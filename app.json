@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Recife Saúde",
+    "slug": "recife-saude-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.recifesaude.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "O Recife Saúde precisa da sua localização para encontrar estabelecimentos de saúde próximos a você."
+      }
+    },
+    "android": {
+      "package": "com.recifesaude.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "O Recife Saúde precisa da sua localização para encontrar estabelecimentos de saúde próximos a você."
+        }
+      ]
+    ]
+  }
+}
